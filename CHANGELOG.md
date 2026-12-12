@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.0](https://github.com/CallumKerson/python-template/compare/v0.6.2...v0.7.0) (2026-12-12)
+
+
+### ✨ Features
+
+* **template:** load hk's modules through hk: URIs ([#60](https://github.com/CallumKerson/python-template/issues/60)) ([e57487b](https://github.com/CallumKerson/python-template/commit/e57487bf93f6cad97f632ada31ce6b497ef5b541))
+
 ## [0.6.2](https://github.com/CallumKerson/python-template/compare/v0.6.1...v0.6.2) (2026-10-30)
 
 

@@ -16,7 +16,7 @@ tasks, and `template/` is what gets copied.
 ## Rules
 
 - Never put a version in `template/`. Tools are `"latest"` in
-  `template/.config/mise.toml.jinja`, hk's package version is `LATEST` in
+  `template/.config/mise.toml.jinja`, `min_hk_version` is `LATEST` in
   `template/.config/hk.pkl.jinja`, Python dependencies are bare names, GitHub
   Actions use major tags (`@v6`), and the Renovate preset has no tag. The
   generated project's `mise run pin` (`template/.config/mise/tasks/pin.py`)

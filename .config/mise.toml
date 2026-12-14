@@ -47,7 +47,7 @@ run = "uv run pytest"
 version = "0.30.0"
 
 [tools.aube]
-version = "v2.10.1"
+version = "v2.11.3"
 
 [tools.hk]
 version = "2.16.0"

@@ -1,4 +1,6 @@
 [default.extend-words]
+# jdx/arbitre, the GitHub Actions linter
+arbitre = "arbitre"
 # ruff rule prefix in pyproject.toml.jinja
 CPY = "CPY"
 

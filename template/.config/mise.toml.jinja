@@ -67,17 +67,15 @@ run = ["uvx copier update --skip-answered --answers-file .copier-answers.yaml", 
 version = "latest"
 {%- if github %}
 
+[tools.arbitre]
+version = "latest"
+
 [tools.aube]
 version = "latest"
 {%- endif %}
 
 [tools.hk]
 version = "latest"
-{%- if github %}
-
-[tools.jactionlint]
-version = "2.7.2"
-{%- endif %}
 {%- if github %}
 
 [tools.oxfmt]

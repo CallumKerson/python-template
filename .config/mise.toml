@@ -46,14 +46,14 @@ run = "uv run pytest"
 [tools."aqua:owenlamont/ryl"]
 version = "0.30.0"
 
+[tools.arbitre]
+version = "3.1.0"
+
 [tools.aube]
 version = "v2.11.3"
 
 [tools.hk]
-version = "2.16.0"
-
-[tools.jactionlint]
-version = "v2.5.0"
+version = "2.18.0"
 
 [tools.oxfmt]
 version = "0.72.0"

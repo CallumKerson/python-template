@@ -19,7 +19,7 @@ local linters = new Mapping<String, Step> {
   ["detect_private_key"] = Builtins.detect_private_key
   ["fix_smart_quotes"] = Builtins.fix_smart_quotes
 {%- if github %}
-  ["jactionlint"] = Builtins.jactionlint
+  ["arbitre"] = Builtins.arbitre
   // Other file types have their own linters
   ["json"] = (Builtins.oxfmt) {
     glob = List("**/*.json", "**/*.jsonc")
@@ -45,7 +45,7 @@ local linters = new Mapping<String, Step> {
 local commit_message_check = new Mapping<String, Step> {
   ["check_conventional_commit"] = Builtins.check_conventional_commit
   ["typos"] {
-    check = "typos {% raw %}{{commit_msg_file}}{% endraw %}"
+    check = "typos --config .typos.toml {% raw %}{{commit_msg_file}}{% endraw %}"
   }
 }
 

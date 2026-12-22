@@ -60,7 +60,7 @@ version = "0.72.0"
 depends = ["aube"]
 
 [tools.ruff]
-version = "0.17.6"
+version = "0.17.7"
 
 [tools.rumdl]
 version = "0.2.79"

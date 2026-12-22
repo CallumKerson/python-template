@@ -19,12 +19,18 @@ run = "hk check --all --no-fail-fast"
 {%- if github %}
 
 [tasks.check-auto]
-description = "Check all files on main, or only changed files on other branches"
+description = "Check all files on main or when tool config changes, otherwise only changed files"
+# A linter update or config change can fail files the branch didn't touch
 run = '''
 if [ "$(git branch --show-current)" = "main" ]; then
   mise run check-all
-else
+  exit
+fi
+git fetch origin main
+if git diff --quiet origin/main HEAD -- .config .typos.toml pyproject.toml uv.lock; then
   mise run check-pr
+else
+  mise run check-all
 fi
 '''
 

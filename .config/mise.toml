@@ -56,7 +56,7 @@ version = "v2.12.0"
 version = "2.18.0"
 
 [tools.oxfmt]
-version = "0.72.0"
+version = "0.83.0"
 depends = ["aube"]
 
 [tools.ruff]

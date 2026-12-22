@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.7.0](https://github.com/CallumKerson/python-template/compare/v0.6.2...v0.7.0) (2026-12-22)
+
+
+### ✨ Features
+
+* **template:** load hk's modules through hk: URIs ([#60](https://github.com/CallumKerson/python-template/issues/60)) ([e57487b](https://github.com/CallumKerson/python-template/commit/e57487bf93f6cad97f632ada31ce6b497ef5b541))
+
+
+### 🐛 Bug Fixes
+
+* lint every file when tool config changes ([#84](https://github.com/CallumKerson/python-template/issues/84)) ([36eaee9](https://github.com/CallumKerson/python-template/commit/36eaee96976bf9cf3675bb8d2b381032e460f1a8))
+
 ## [0.6.2](https://github.com/CallumKerson/python-template/compare/v0.6.1...v0.6.2) (2026-10-30)
 
 
